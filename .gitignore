@@ -1,22 +1,28 @@
-# Ignore model weights and preprocessing artifacts
-*.h5
-*.pkl
-*.joblib
-*.hdf5
-
-# Ignore dataset directories if any
-data/
-datasets/
-
-# Ignore Python cache files
+# Python and FastAPI
 __pycache__/
 *.pyc
-
-# Ignore local environment and logs
+*.pyo
+*.pyd
+*.db
 .env
-*.log
+.DS_Store
 
-# Flutter build outputs (if combined project)
+# Model and data files
+*.h5
+*.hdf5
+*.joblib
+*.pkl
+data/
+datasets/
+saved_models/
+models/
+
+# Logs and temporary
+logs/
+*.log
+*.csv
+
+# Flutter build outputs
 build/
 .flutter-plugins
 .flutter-plugins-dependencies
