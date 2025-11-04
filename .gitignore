@@ -1,0 +1,28 @@
+# Ignore model weights and preprocessing artifacts
+*.h5
+*.pkl
+*.joblib
+*.hdf5
+
+# Ignore dataset directories if any
+data/
+datasets/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore local environment and logs
+.env
+*.log
+
+# Flutter build outputs (if combined project)
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+android/.gradle/
+android/app/build/
+ios/Pods/

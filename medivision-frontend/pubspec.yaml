@@ -1,0 +1,46 @@
+name: medivision_frontend
+description: "A new Flutter project."
+
+# Prevent accidental publishing to pub.dev
+publish_to: 'none'
+
+# Version and build number
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.7  # or latest on pub.dev
+  http: ^1.2.1
+  permission_handler: ^11.3.1 # For requesting storage permissions
+  image_gallery_saver: ^2.0.3 # To save the image to gallery
+  path_provider: ^2.1.3      # To get temporary directory (needed by saver)
+  pdf: ^3.11.0          # Core PDF creation library
+  printing: ^5.12.0     # For saving/sharing the PDF
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+
+  # Uncomment and configure below to add custom fonts:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
