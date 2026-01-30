@@ -21,9 +21,9 @@ Each module focuses on a specific disease area (Skin, Pneumonia, Brain Tumor, Pa
 | 📊 **PDF Report Generation**        | Exports diagnosis, patient info, and Grad-CAM visualization.         | ✅ Done               |
 | ⚙️ **FastAPI Backend**              | Serves modular endpoints for each disease model.                     | ✅ Done               |
 | 📱 **Flutter Frontend**             | Cross-platform app for image upload and report viewing.              | ✅ Partially Complete |
-| ☁️ **MongoDB Atlas Integration**    | For user authentication and report storage.                          | 🔄 Pending           |
-| 💬 **AI Chatbot Assistant**         | Explains disease terms and results to users.                         | 🔄 Planned           |
-| 👁️ **Diabetic Retinopathy Module** | Under retraining for better generalization.                           | 🔄 In Progress       |
+| ☁️ **MongoDB Atlas Integration**    | For user authentication and report storage.                          | ✅ Completed          |
+| 💬 **AI Chatbot Assistant**         | Explains disease terms and results to users.                         |  ✅ Completed         |
+ 👁️ **Diabetic Retinopathy Module** | Under retraining for better generalization.                           |✅ Completed           |
 
 🧰 Tech Stack
 | Layer                | Technology                                   |
@@ -114,3 +114,4 @@ AI Developer | FastAPI + Flutter Enthusiast
 
 License
 This project is released under the MIT License.
+
